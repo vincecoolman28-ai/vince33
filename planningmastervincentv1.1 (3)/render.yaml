@@ -1,0 +1,14 @@
+
+services:
+  - type: web
+    name: planning-master-fathia
+    runtime: node
+    # On force explicitement la racine à '.'
+    rootDir: .
+    buildCommand: npm install && npm run build
+    publishDir: dist
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: API_KEY
+        sync: false
